@@ -1,0 +1,20 @@
+{
+  "name": "datamol",
+  "package": "datamol",
+  "version": "1.0.0",
+  "title": "مكتبة datamol — مكتبة datamol للغة APL للغة APL",
+  "description": "مكتبة datamol للغة APL. كلمات عربية للغة APL تلف حزمة datamol.",
+  "entry": "datamol_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "datamol"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "datamol"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-datamol"
+}
