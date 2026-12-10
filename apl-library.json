@@ -3,7 +3,7 @@
  "package": "datamol",
  "version": "1.0.0",
  "title": "مكتبة datamol للغة APL",
- "description": "مكتبة datamol للغة APL. كلمات عربية للغة APL تلف حزمة datamol.",
+ "description": "التعامل مع الجزيئات الكيميائية بأسماء عربية: المحاذاة والحساب الإحداثي ثنائي الأبعاد.",
  "entry": "datamol_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
